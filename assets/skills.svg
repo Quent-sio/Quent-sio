@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="330" viewBox="0 0 860 330" role="img" aria-label="Compétences : systèmes, virtualisation, réseaux, scripting, web">
+  <style>
+    .mono{font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+    .p{fill:#00ff9c}.c{fill:#22d3ee}.t{fill:#d7e0ea}.m{fill:#959da6}
+    .row{opacity:0;animation:in .5s ease-out forwards}
+    @keyframes in{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}
+    @media (prefers-reduced-motion:reduce){.row{animation:none;opacity:1}}
+  </style>
+  <rect x="1" y="1" width="858" height="328" rx="12" fill="#070b0e" stroke="#373d43"/>
+  <path d="M1 13a12 12 0 0 1 12-12h834a12 12 0 0 1 12 12v27H1z" fill="#1f2429"/>
+  <circle cx="24" cy="21" r="6" fill="#ff5f57"/><circle cx="44" cy="21" r="6" fill="#febc2e"/><circle cx="64" cy="21" r="6" fill="#28c840"/>
+  <text x="430" y="26" text-anchor="middle" class="mono m" font-size="13">visiteur@portfolio: ~/competences</text>
+
+  <g class="mono">
+    <text x="24" y="74" font-size="16"><tspan class="p" textLength="202" lengthAdjust="spacingAndGlyphs">visiteur@portfolio:~$</tspan><tspan class="t" dx="14">cat competences.conf</tspan></text>
+
+    <g font-size="15">
+      <g class="row" style="animation-delay:.3s">
+        <text x="24" y="116"><tspan class="c">[systemes]</tspan></text>
+        <text x="210" y="116" class="t">Windows Server · Active Directory · Debian · Ubuntu</text>
+      </g>
+      <g class="row" style="animation-delay:.6s">
+        <text x="24" y="152"><tspan class="c">[virtualisation]</tspan></text>
+        <text x="210" y="152" class="t">Proxmox · VMware</text>
+      </g>
+      <g class="row" style="animation-delay:.9s">
+        <text x="24" y="188"><tspan class="c">[reseaux]</tspan></text>
+        <text x="210" y="188" class="t">Cisco Packet Tracer · VPN WireGuard · IDS/IPS · honeypot</text>
+      </g>
+      <g class="row" style="animation-delay:1.2s">
+        <text x="24" y="224"><tspan class="c">[scripting]</tspan></text>
+        <text x="210" y="224" class="t">Bash · Python · C++</text>
+      </g>
+      <g class="row" style="animation-delay:1.5s">
+        <text x="24" y="260"><tspan class="c">[web]</tspan></text>
+        <text x="210" y="260" class="t">HTML · CSS · PHP · MySQL</text>
+      </g>
+      <g class="row" style="animation-delay:1.8s">
+        <text x="24" y="302" class="m"># en cours : durcissement Linux, détection d'intrusion, anglais technique</text>
+      </g>
+    </g>
+  </g>
+</svg>
