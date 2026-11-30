@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="380" viewBox="0 0 860 380" role="img" aria-label="Terminal : whoami — Quentin Deysine, étudiant BTS SIO SISR">
+  <style>
+    .mono{font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+    .p{fill:#00ff9c}.c{fill:#22d3ee}.t{fill:#d7e0ea}.m{fill:#959da6}
+    .type{animation:type 1.1s steps(22,end) both}
+    .out{opacity:0;animation:show .01s linear forwards}
+    .cur{animation:blink 1s step-end infinite}
+    @keyframes type{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+    @keyframes show{to{opacity:1}}
+    @keyframes blink{50%{opacity:0}}
+    @media (prefers-reduced-motion:reduce){.type,.out{animation:none;opacity:1;clip-path:none}.cur{animation:none}}
+  </style>
+  <defs>
+    <filter id="glow" x="-10%" y="-30%" width="120%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Fenêtre -->
+  <rect x="1" y="1" width="858" height="378" rx="12" fill="#070b0e" stroke="#373d43"/>
+  <path d="M1 13a12 12 0 0 1 12-12h834a12 12 0 0 1 12 12v27H1z" fill="#1f2429"/>
+  <circle cx="24" cy="21" r="6" fill="#ff5f57"/><circle cx="44" cy="21" r="6" fill="#febc2e"/><circle cx="64" cy="21" r="6" fill="#28c840"/>
+  <text x="430" y="26" text-anchor="middle" class="mono m" font-size="13">visiteur@portfolio: ~</text>
+
+  <g class="mono" font-size="16">
+    <!-- whoami -->
+    <text x="24" y="76" textLength="202" lengthAdjust="spacingAndGlyphs"><tspan class="p">visiteur@portfolio:~$</tspan></text>
+    <text x="238" y="76" class="t type" style="animation-delay:.4s">whoami</text>
+
+    <g class="out" style="animation-delay:1.6s">
+      <text x="24" y="108" class="m" font-size="15">Bonjour, je suis</text>
+      <text x="24" y="148" class="p" font-size="34" font-weight="700" filter="url(#glow)">Quentin Deysine</text>
+      <text x="24" y="178" class="c" font-size="16">Étudiant BTS SIO SISR — systèmes, réseaux &amp; cybersécurité</text>
+    </g>
+
+    <!-- cat presentation.txt -->
+    <text x="24" y="222" class="out" style="animation-delay:2.2s" textLength="202" lengthAdjust="spacingAndGlyphs"><tspan class="p">visiteur@portfolio:~$</tspan></text>
+    <text x="238" y="222" class="t type" style="animation-delay:2.4s">cat presentation.txt</text>
+
+    <g class="out" style="animation-delay:3.7s" font-size="15">
+      <text x="24" y="254" class="t">Passionné de technologies et de cybersécurité, j'installe,</text>
+      <text x="24" y="276" class="t">j'administre et je sécurise des infrastructures.</text>
+      <text x="24" y="306" class="m">» Alternance chez ESPL · My Digital School Angers · 2026-2028</text>
+    </g>
+
+    <!-- invite finale -->
+    <g class="out" style="animation-delay:4.3s">
+      <text x="24" y="348" textLength="202" lengthAdjust="spacingAndGlyphs"><tspan class="p">visiteur@portfolio:~$</tspan></text>
+      <rect x="238" y="334" width="10" height="18" fill="#00ff9c" class="cur"/>
+    </g>
+  </g>
+</svg>
