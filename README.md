@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/terminal.svg" alt="visiteur@portfolio:~$ whoami — Quentin Deysine, étudiant BTS SIO SISR (systèmes, réseaux et cybersécurité)" width="100%">
+<img src="./assets/terminal.svg" alt="visiteur@portfolio:~$ whoami — Quentin, étudiant BTS SIO SISR (systèmes, réseaux et cybersécurité)" width="100%">
 
 <br>
 
