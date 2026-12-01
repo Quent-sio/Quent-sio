@@ -30,7 +30,7 @@
 
     <g class="out" style="animation-delay:1.6s">
       <text x="24" y="108" class="m" font-size="15">Bonjour, je suis</text>
-      <text x="24" y="148" class="p" font-size="34" font-weight="700" filter="url(#glow)">Quentin Deysine</text>
+      <text x="24" y="148" class="p" font-size="34" font-weight="700" filter="url(#glow)">Quentin </text>
       <text x="24" y="178" class="c" font-size="16">Étudiant BTS SIO SISR — systèmes, réseaux &amp; cybersécurité</text>
     </g>
 
