@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="380" viewBox="0 0 860 380" role="img" aria-label="Terminal : whoami — Quentin Deysine, étudiant BTS SIO SISR">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="380" viewBox="0 0 860 380" role="img" aria-label="Terminal : whoami — Quentin D., étudiant BTS SIO SISR">
   <style>
     .mono{font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
     .p{fill:#00ff9c}.c{fill:#22d3ee}.t{fill:#d7e0ea}.m{fill:#959da6}
@@ -30,7 +30,7 @@
 
     <g class="out" style="animation-delay:1.6s">
       <text x="24" y="108" class="m" font-size="15">Bonjour, je suis</text>
-      <text x="24" y="148" class="p" font-size="34" font-weight="700" filter="url(#glow)">Quentin </text>
+      <text x="24" y="148" class="p" font-size="34" font-weight="700" filter="url(#glow)">Quentin D.</text>
       <text x="24" y="178" class="c" font-size="16">Étudiant BTS SIO SISR — systèmes, réseaux &amp; cybersécurité</text>
     </g>
 
